@@ -9,7 +9,8 @@ edu:
   - Berufsbildnerin KV
   - Dipl. Kaufmännische Ausbildung EFZ
 core:
-Eveline Balsiger ist die kompetente Frau im «Hintergrund». Sie unterstützt die Coaches in arbeitsmarktrelevanten Themen wie der Dossiererstellung, der Akquise und der Kontaktpflege zu Arbeitgebenden. Zudem sorgt sie für einen reibungslosen administrativen Ablauf. 
+ Eveline Balsiger ist die kompetente Frau im «Hintergrund». Sie unterstützt die Coaches in arbeitsmarktrelevanten Themen wie der Dossiererstellung, der Akquise und der Kontaktpflege zu Arbeitgebenden. 
+ Zudem sorgt sie für einen reibungslosen administrativen Ablauf. 
 
-Mit ihrer langjährigen Erfahrung als Berufsbildnerin und ihrem kaufmännischen Fachwissen bringt sie wertvolle Kompetenzen mit, um das Fachteam tatkräftig zu unterstützen.
+ Mit ihrer langjährigen Erfahrung als Berufsbildnerin und ihrem kaufmännischen Fachwissen bringt sie wertvolle Kompetenzen mit, um das Fachteam tatkräftig zu unterstützen.
 ---
