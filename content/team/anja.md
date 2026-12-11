@@ -1,7 +1,7 @@
 ---
 title: Anja Aeschbach
 date: 2023-07-06
-role: Jobcoach für Stellensuchende / Fachfrau für berufliche Eingliederung
+role: Jobcoach für Stellensuchende / Fachfrau für berufliche Eingliederung / Co-Geschäftsleiterin
 email: anja.aeschbach@procedere-cmg.ch
 phone: 062 207 07 80
 edu: 	
