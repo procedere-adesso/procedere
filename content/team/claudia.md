@@ -1,7 +1,7 @@
 ---
 title: Claudia Meschi
 date: 2023-07-06
-role: Geschäftsführerin, Case Managerin
+role: Jobcoach für Stellensuchende / Fachfrau für berufliche Eingliederung sowie Gesundheitsmanagement
 email: claudia.meschi@procedere-cmg.ch
 phone: 062 207 00 14
 edu: 	
