@@ -1,17 +1,21 @@
 ---
 title: Anja Aeschbach
-sort: 03 Aeschbach Anja
-date: 2025-11-25
-role: Case Managerin / Job Coachin / Co-Geschäftsleiterin
+date: 2023-07-06
+role: Jobcoach für Stellensuchende / Fachfrau für berufliche Eingliederung
 email: anja.aeschbach@procedere-cmg.ch
 phone: 062 207 07 80
-edu:
+edu: 	
   - Sozialpädagogin HF
-  - Praxisausbilderin und Kursleiterin (SVEB 1)
-  - CAS Leiten von Teams
-  - gel. Coiffeuse EFZ
+  - Führungsperson und Coach
+  - Erwachsenenbildnerin SVEB 1
+  - Dipl. Coiffeuse EFZ
 core:
-  - Berufliche Integration in Betrieben
-  - Führung von komplexen Job Coaching Mandaten
-  - Akquise von Arbeitstraingsplätzen
+Anja Aeschbach kennt sich im Stellenmarkt in der Nordwestschweiz bestens aus und verfügt über ein breites Netzwerk. Sie legt grossen Wert auf eine offene und klare Kommunikation, um die persönlichen Ressourcen zu stärken und die Stellensuchenden - sowie erkrankte Menschen, gezielt auf den Arbeitsmarkt vorzubereiten. 
+Die Akquise von Arbeitstrainingsplätzen ist ebenso eine Kernkompetenz von ihr. 
+
+Mit dem Hintergrund der Arbeit mit psychisch kranken Menschen verfügt sie das Wissen und die Kompetenz, die Themen Arbeit, Gesundheit und Leistung zu verknüpfen.
 ---
+
+
+
+

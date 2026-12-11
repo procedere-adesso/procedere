@@ -1,20 +1,16 @@
 ---
 title: Claudia Meschi
-sort: 02 Meschi Claudia
-date: 2025-11-25
-role: Case Managerin / Job Coachin / Co-Geschäftsleiterin
+date: 2023-07-06
+role: Geschäftsführerin, Case Managerin
 email: claudia.meschi@procedere-cmg.ch
 phone: 062 207 00 14
-edu:
-  - Sozialarbeiterin & Sozialpädagogin FH
-  - Führungsausbildung FHNW
-  - Gesundheits- und Disability Management FH Luzern
-  - Laufbahncoach FHNW
-  - Erwachsenbildnerin SVEB 1
-  - Stressmanagement & Stressregulations-Trainerin SZS
-  - Kaufmännische Grundausbildung
+edu: 	
+  - Sozialarbeiterin & Laufbahncoach FH
+  - Führungsperson und Coach
+  - Erwachsenenbildnerin SVEB1
+  - Stressregulations-Trainerin SZS
+  - Dipl. Kauffrau EFZ
 core:
-  - Berufs- und Führungspraxis als Sozialarbeiterin und Job Coach
-  - Führung von komplexen Case Management Mandaten
-  - Seminarleiterin in Unternehmen und NPO's
+Claudia Meschi verfügt über langjährige Erfahrung als Jobcoach, sowie Beraterin im Gesundheitsmanagement und in Betrieben. Als Jobcoach sowie als Unternehmerin hat sie ein grosses Netzwerk und verfügt über die nötige Nähe zum Arbeitsmarkt. Dieses Verständnis ermöglicht es ihr die Personen auf die realen Anforderungen im Arbeitsmarkt vorzubereiten und die Vermittlungsfähigkeit gezielt zu verbessern.
+Dank ihres Hintergrunds im Betrieblichen Gesundheitsmanagement (BGM) verfügt sie über das Wissen und die Kompetenz, die Themen Arbeit, Gesundheit und Leistung miteinander zu verknüpfen.
 ---
