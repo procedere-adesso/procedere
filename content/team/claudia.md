@@ -11,6 +11,10 @@ edu:
   - Stressregulations-Trainerin SZS
   - Dipl. Kauffrau EFZ
 core:
-Claudia Meschi verfügt über langjährige Erfahrung als Jobcoach, sowie Beraterin im Gesundheitsmanagement und in Betrieben. Als Jobcoach sowie als Unternehmerin hat sie ein grosses Netzwerk und verfügt über die nötige Nähe zum Arbeitsmarkt. Dieses Verständnis ermöglicht es ihr die Personen auf die realen Anforderungen im Arbeitsmarkt vorzubereiten und die Vermittlungsfähigkeit gezielt zu verbessern.
-Dank ihres Hintergrunds im Betrieblichen Gesundheitsmanagement (BGM) verfügt sie über das Wissen und die Kompetenz, die Themen Arbeit, Gesundheit und Leistung miteinander zu verknüpfen.
+Claudia Meschi verfügt über langjährige Erfahrung als Jobcoach, sowie Beraterin im Gesundheitsmanagement 
+und in Betrieben. Als Jobcoach sowie als Unternehmerin hat sie ein grosses Netzwerk und verfügt über die nötige Nähe zum 
+Arbeitsmarkt. Dieses Verständnis ermöglicht es ihr die Personen auf die realen Anforderungen im Arbeitsmarkt 
+vorzubereiten und die Vermittlungsfähigkeit gezielt zu verbessern.
+Dank ihres Hintergrunds im Betrieblichen Gesundheitsmanagement (BGM) verfügt sie über das Wissen und die Kompetenz, die 
+Themen Arbeit, Gesundheit und Leistung miteinander zu verknüpfen.
 ---
